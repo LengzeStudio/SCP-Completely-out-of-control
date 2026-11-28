@@ -58,6 +58,7 @@ public class 多人游戏管理器 : NetworkManager
     {
         base.OnServerAddPlayer(conn);
         StartCoroutine(获取玩家物体(conn));
+        多人_状态_对局开启.singleton.加时();
     }
     // 协程获取玩家物体
     IEnumerator 获取玩家物体(NetworkConnectionToClient conn)
