@@ -33,6 +33,11 @@ public sealed class 玩家输入 : MonoBehaviour
 
     [SerializeField] private InputActionAsset 资产;
 
+    [Header("输入死区")]
+    [Tooltip("摇杆未回中 / 手柄漂移时的残值。低于这个值一律当成 0，避免角色不按键盘也自己走。")]
+    [Range(0f, 0.9f)]
+    public float 移动死区 = 0.2f;
+
     private InputActionMap _游戏;
     private InputActionMap _界面;
     private InputAction _移动;
@@ -102,6 +107,9 @@ public sealed class 玩家输入 : MonoBehaviour
 
         Vector2 移动 = _移动 != null ? _移动.ReadValue<Vector2>() : Vector2.zero;
         Vector2 视角 = _视角 != null ? _视角.ReadValue<Vector2>() : Vector2.zero;
+
+        // 死区：手柄左摇杆松手回不到 0 时会产生一点点残值，不清掉角色就会一直往一个方向漂
+        if (移动.sqrMagnitude < 移动死区 * 移动死区) 移动 = Vector2.zero;
 
         // 结构体必须整体赋值，不能分别改成员
         本帧 = new 输入帧(移动, 视角 * 灵敏度());

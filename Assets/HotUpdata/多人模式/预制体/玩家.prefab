@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 7225598411782060842}
   - component: {fileID: 3814503452038766084}
   - component: {fileID: 2490392116617258303}
-  - component: {fileID: 4393067786719155140}
   - component: {fileID: 5963857386333860802}
   m_Layer: 0
   m_Name: "\u6D4B\u8BD5\u89D2\u8272"
@@ -89,29 +88,6 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!136 &4393067786719155140
-CapsuleCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2800591942072122753}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.5
-  m_Height: 2
-  m_Direction: 1
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!143 &5963857386333860802
 CharacterController:
   m_ObjectHideFlags: 0
@@ -152,6 +128,7 @@ GameObject:
   - component: {fileID: 2224304401836412081}
   - component: {fileID: 1510389857941003550}
   - component: {fileID: 3148985715190517676}
+  - component: {fileID: 4256287010995941599}
   m_Layer: 0
   m_Name: "\u73A9\u5BB6"
   m_TagString: Untagged
@@ -308,6 +285,8 @@ MonoBehaviour:
   "\u6700\u5927\u4E0B\u843D\u901F\u5EA6": -50
   "\u8D34\u5730\u901F\u5EA6": -2
   "\u8DF3\u8DC3\u901F\u5EA6": 5
+  "\u51FA\u751F\u8D34\u5730": 1
+  "\u8D34\u5730\u5BB9\u5DEE": 0.5
 --- !u!114 &2224304401836412081
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -365,6 +344,24 @@ MonoBehaviour:
   "\u89C6\u89D2": {fileID: 2224304401836412081}
   "\u63D2\u503C\u901F\u5EA6": 15
   "\u77AC\u79FB\u8DDD\u79BB": 5
+--- !u!114 &4256287010995941599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4089838809425992373}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b4a8e4853ea9be40bf89975d9ad4d75, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  Name: 
+  IsOnline: 0
+  VToken: 
 --- !u!1 &8314553697879538866
 GameObject:
   m_ObjectHideFlags: 0

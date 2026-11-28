@@ -61,7 +61,10 @@ public class UI_覆盖界面_管理器 : MonoBehaviour
         }
         if (_覆盖界面列表.Count == 0)
         {
-            退出确认按钮覆盖页面界面_GameObject.SetActive(false);
+            if (退出确认按钮覆盖页面界面_GameObject != null)
+            {
+                退出确认按钮覆盖页面界面_GameObject.SetActive(false);
+            }
         }
     }
 
