@@ -33,6 +33,7 @@ public class 多人游戏管理器 : NetworkManager
     // 断开连接
     public override void OnClientDisconnect()
     {
+        base.OnClientDisconnect();
         // 切回主界面
         StartCoroutine(加载游戏场景());
     }
@@ -51,5 +52,22 @@ public class 多人游戏管理器 : NetworkManager
         SceneHandle handle = package.LoadSceneAsync(location, sceneMode, physicsMode, allowSceneActivation);
         yield return handle;
         Debug.Log($"Scene name is {handle.SceneName}");
+    }
+    // 玩家加入服务器
+    public override void OnServerAddPlayer(NetworkConnectionToClient conn)
+    {
+        base.OnServerAddPlayer(conn);
+        StartCoroutine(获取玩家物体(conn));
+    }
+    // 协程获取玩家物体
+    IEnumerator 获取玩家物体(NetworkConnectionToClient conn)
+    {
+        yield return new WaitUntil(() => conn.identity.gameObject != null);
+        var playerGameObject = conn.identity.gameObject;
+        多人游戏_玩家列表.singleton.PlayerList.Add(new 多人游戏_玩家列表.玩家List()
+        {
+            PlayerId = conn.identity.netId,
+            PlayerGameObject = playerGameObject
+        });
     }
 }

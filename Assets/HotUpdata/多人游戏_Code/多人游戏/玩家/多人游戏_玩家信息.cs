@@ -14,18 +14,28 @@ public class 多人游戏_玩家信息 : NetworkBehaviour
     // 仅服务器
     public string vToken;
     
+    private int _playerNameLength = 32;
+    
     [Command]
     public void CmdSetName(string name)
     {
+        if (!isServer)
+        {
+            return;
+        }
+        // 只能有 {_playerNameLength} 个字符
+        if (name.Length > _playerNameLength)
+        {
+            name = name.Substring(0, _playerNameLength);
+        }
         playerName = name;
     }
-
-    public override void OnStartServer()
+    public override void OnStartClient()
     {
-        // 随机数
-        string random = new Random().Next(1000, 9999).ToString();
-        playerName = $"测试玩家{ random }";
-        vToken = random;               // 真实 token 可由外部登录逻辑赋值
-        isOnline = true;
+        if (!isClient)
+        {
+            return;
+        }
+        CmdSetName($"玩家");
     }
 }
