@@ -178,7 +178,7 @@ public class 热更新_多人模式 : MonoBehaviour
 
     //补充元数据dll的列表
     //通过RuntimeApi.LoadMetadataForAOTAssembly()函数来补充AOT泛型的原始元数据
-    private static List<string> AOTMetaAssemblyFiles { get; } = new() { "mscorlib.dll", "System.dll", "System.Core.dll", };
+    private static List<string> AOTMetaAssemblyFiles { get; } = new() { "mscorlib.dll", "System.dll", "System.Core.dll","Mirror.dll" };
     private static Dictionary<string, TextAsset> s_assetDatas = new Dictionary<string, TextAsset>();
     private static Assembly _hotUpdateAss;
     

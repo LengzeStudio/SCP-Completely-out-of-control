@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using YooAsset;
@@ -10,6 +11,7 @@ public class UI_背包_物品描述 : MonoBehaviour
     public TMP_Text itemDescriptionText;// 物品描述
     public GameObject itemTypeList;// 物品类型列表
     public GameObject itemTypePrefab;// 物品类型预制体
+    public GameObject itemDescriptionRootGameObject;// 物品描述根游戏对象
     public 物品数据 _物品数据;// 物品数据
     
     
@@ -23,17 +25,39 @@ public class UI_背包_物品描述 : MonoBehaviour
     // 设置物品信息
     public void SetItemInfo(long itemID)
     {
-        if (_物品数据 is null)
+        // 如果物品ID为0，则隐藏物品描述
+        if (itemID == 0)
         {
-            Debug.LogError("物品数据为空");
+            itemDescriptionRootGameObject.SetActive(false);
             return;
         }
-        // 查找数据
-        var itemData = _物品数据.Main.Find(x => x.id == itemID);
-        if (itemData == null)
+        itemDescriptionRootGameObject.SetActive(true);
+        bool noFind = false;
+        物品数据Entity itemData = new 物品数据Entity();
+        if (_物品数据 is null)
         {
-            Debug.LogError("物品数据不存在");
-            return;
+            noFind = true;
+        }
+        else
+        {
+            // 查找数据
+            itemData = _物品数据.Main.Find(x => x.id == itemID);
+            if (itemData == null)
+            {
+                noFind = true;
+            }
+        }
+
+        if (noFind)
+        {
+            var 替换 = new 物品数据Entity()
+            {
+                id = 0,
+                name = "错误物品",
+                introduction = $"物品ID: {itemID}",
+                obj_type = new string[] { "错误物品" }
+            };
+            itemData = 替换;
         }
         
         // 设置UI

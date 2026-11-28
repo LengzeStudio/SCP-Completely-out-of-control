@@ -19,3 +19,33 @@ MonoBehaviour:
     obj_type:
     - Test
     - "\u6742\u7269"
+  - id: 10001
+    name: "(test)\u7269\u4F53\u6D4B\u8BD502"
+    introduction: "(test)\u7269\u4F53\u6D4B\u8BD502\u7269\u4F53"
+    obj_type:
+    - Test
+    - "\u6742\u7269"
+  - id: 10002
+    name: "(test)\u7269\u4F53\u6D4B\u8BD503"
+    introduction: "(test)\u7269\u4F53\u6D4B\u8BD503\u7269\u4F53"
+    obj_type:
+    - Test
+    - "\u6742\u7269"
+  - id: 10003
+    name: "(test)\u7269\u4F53\u6D4B\u8BD504"
+    introduction: "(test)\u7269\u4F53\u6D4B\u8BD504\u7269\u4F53"
+    obj_type:
+    - Test
+    - "\u6742\u7269"
+  - id: 10004
+    name: "(test)\u7269\u4F53\u6D4B\u8BD505"
+    introduction: "(test)\u7269\u4F53\u6D4B\u8BD505\u7269\u4F53"
+    obj_type:
+    - Test
+    - "\u6742\u7269"
+  - id: 10005
+    name: "(test)\u7269\u4F53\u6D4B\u8BD506"
+    introduction: "(test)\u7269\u4F53\u6D4B\u8BD506\u7269\u4F53"
+    obj_type:
+    - Test
+    - "\u6742\u7269"
