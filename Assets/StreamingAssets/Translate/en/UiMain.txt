@@ -1,0 +1,11 @@
+继续游戏=Continue Game
+设置=Settings
+退出对局=Exit Match
+退出到桌面=Exit to Desktop
+开启对局=Start Match
+已连接=Connected
+回合即将开始=The round is about to start
+回合暂停=Round Paused
+
+
+

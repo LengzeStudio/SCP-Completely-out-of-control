@@ -28,7 +28,7 @@ public class 开发_UI_进入主界面_按钮 : MonoBehaviour
     IEnumerator 加载场景()
     {
         var package = YooAssets.GetPackage("多人模式包");
-        string location = "Assets/HotUpdata/多人模式/场景/主场景.unity";
+        string location = "Assets/HotUpdata/多人模式/场景/SiteCN-21.unity";
         var sceneMode = UnityEngine.SceneManagement.LoadSceneMode.Single;
         var physicsMode = LocalPhysicsMode.None;
         bool allowSceneActivation = true;

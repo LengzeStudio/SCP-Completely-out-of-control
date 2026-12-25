@@ -226,7 +226,6 @@ GameObject:
   - component: {fileID: 1400785162257359586}
   - component: {fileID: 1605116924378158779}
   - component: {fileID: 3734928175699541513}
-  - component: {fileID: 352797749496483654}
   - component: {fileID: 486355618120075008}
   m_Layer: 5
   m_Name: Button (Legacy)
@@ -339,7 +338,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 352797749496483654}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: 
         m_MethodName: 
         m_Mode: 1
@@ -351,27 +350,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &352797749496483654
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2941103205036380985}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 22927a0fa2a5a2c478e2caa2eb1a2b0f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  "\u97F3\u7B26\u540D\u79F0": +1
-  "\u663E\u793AText": {fileID: 9187465327035171771}
-  UpDot: {fileID: 8220147755297418173}
-  DownDot: {fileID: 3851020305157270491}
-  "\u5F53\u524D\u989C\u8272": {r: 0, g: 0, b: 0, a: 1}
-  "\u6309\u94AE\u63D0\u793A\u6587\u672C": {fileID: 8031039562177034208}
-  "\u6309\u4E0B\u7F29\u653E": 0.9
-  "\u7F29\u653E\u65F6\u957F": 0.06
-  "\u97F3\u91CF": 1
 --- !u!82 &486355618120075008
 AudioSource:
   m_ObjectHideFlags: 0

@@ -1,3 +1,4 @@
+/*
 using System;
 using System.IO;
 using UnityEngine;
@@ -45,3 +46,4 @@ public class 游戏版本 : MonoBehaviour
         public string StringVersion;
     }
 }
+*/
