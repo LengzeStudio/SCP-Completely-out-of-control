@@ -81,15 +81,7 @@ MonoBehaviour:
       GroupDesc: 
       AssetTags: "\u5FC5\u8981"
       ActiveRuleName: EnableGroup
-      Collectors:
-      - CollectPath: "Assets/HotUpdata/\u591A\u4EBA\u6A21\u5F0F/\u591A\u8BED\u8A00\u63A7\u5236\u5668.prefab"
-        CollectorGUID: 7b5c5bda16fc84d429aa0ea050c54b31
-        CollectorType: 0
-        AddressRuleName: AddressByFileName
-        PackRuleName: PackDirectory
-        FilterRuleName: CollectAll
-        AssetTags: 
-        UserData: 
+      Collectors: []
     - GroupName: "\u97F3\u9891"
       GroupDesc: 
       AssetTags: 

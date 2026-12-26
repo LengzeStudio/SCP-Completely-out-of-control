@@ -1,0 +1,19 @@
+{
+    "name": "Dev程序",
+    "rootNamespace": "",
+    "references": [
+        "GUID:4bd8e792e1342924e91704b1ead8b3cd",
+        "GUID:30817c1a0e6d646d99c048fc403f5979"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "ENABLE_DEV_TOOLS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

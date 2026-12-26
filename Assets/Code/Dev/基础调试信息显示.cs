@@ -16,7 +16,7 @@ public class AdvancedDebugInfo : MonoBehaviour
 {
     #region 配置项
     [Header("显示")]
-    public bool showDebugInfo = true;
+    public bool showDebugInfo = false;
     public int fontSize = 13;
     public Color textColor = Color.white;
     public Color backgroundColor = new Color(0f, 0f, 0f, 0.72f);
@@ -122,6 +122,18 @@ public class AdvancedDebugInfo : MonoBehaviour
     #endregion
 
     #region 生命周期
+    // 游戏启动后自动创建一份调试面板，并让它跨场景保留。
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    private static void AutoCreate()
+    {
+        if (FindFirstObjectByType<AdvancedDebugInfo>(FindObjectsInactive.Include) != null)
+            return;
+
+        var go = new GameObject(nameof(AdvancedDebugInfo));
+        go.AddComponent<AdvancedDebugInfo>();
+        DontDestroyOnLoad(go);
+    }
+
     void Awake()
     {
         _bgTex = new Texture2D(1, 1);
