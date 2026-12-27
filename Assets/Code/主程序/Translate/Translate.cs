@@ -59,17 +59,19 @@ public class Translate : MonoBehaviour
         // 加载翻译文件
         path = Path.Combine(path, language);
         Debug.Log($"Translate file path: {path}");
+        
+        // 检查翻译文件夹是否存在
+        if (!Directory.Exists(path))
+        {
+            Debug.LogError("Translate directory not found");
+            return;
+        }
 
         // 获取当前文件夹下的所有文件
         string[] files = Directory.GetFiles(path);
 
         // 将每个文件加载到翻译字典中
         translateDict = new Dictionary<string, string>();
-        if (!Directory.Exists(path))
-        {
-            Debug.LogError("Translate directory not found");
-            return;
-        }
 
         string allText = "";
         // 累加所有文件内容

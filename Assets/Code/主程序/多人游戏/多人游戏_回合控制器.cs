@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using Mirror;
 
@@ -10,6 +11,8 @@ public class 多人游戏_回合控制器 : NetworkBehaviour
     private bool roundStarted;
 
     public bool RoundStarted => roundStarted;
+    
+    public static event Action OnRoundStarted;
 
     /// <summary>开始回合</summary>
     [Server]
@@ -49,5 +52,8 @@ public class 多人游戏_回合控制器 : NetworkBehaviour
     {
         if (回合控制器面板 != null)
             回合控制器面板.SetActive(!started);
+        
+        if (started)
+            OnRoundStarted?.Invoke();
     }
 }

@@ -25,6 +25,11 @@ public class 多人游戏_网络管理器 : NetworkManager
     {
         开启本地房间(() => { 开启本地服务器(); });
     }
+    
+    public void 连接本地服务器()
+    {
+        开启本地房间(() => { 连接本地房间(); });
+    }
 
     /// <summary>
     /// 加载本地房间场景，加载成功后触发 <paramref name="加载完成回调"/>。
@@ -40,6 +45,7 @@ public class 多人游戏_网络管理器 : NetworkManager
 
         StartCoroutine(加载场景(SiteCN_21, 加载完成回调));
     }
+    
     
     IEnumerator 加载场景(string path, Action 加载完成回调)
     {
@@ -75,7 +81,7 @@ public class 多人游戏_网络管理器 : NetworkManager
     /// <summary>
     /// 在当前已加载完成的房间场景中开启服务器。
     /// </summary>
-    public void 开启服务器()
+    private void 开启服务器()
     {
         if (NetworkServer.active)
         {
@@ -88,7 +94,7 @@ public class 多人游戏_网络管理器 : NetworkManager
     /// <summary>
     /// 开启本地服务器
     /// </summary>
-    public void 开启本地服务器()
+    private void 开启本地服务器()
     {
         if (NetworkServer.active)
         {
@@ -97,6 +103,17 @@ public class 多人游戏_网络管理器 : NetworkManager
         }
 
         StartHost();
+    }
+    
+    private void 连接本地房间()
+    {
+        if (NetworkClient.isConnected)
+        {
+            Debug.LogWarning("[多人游戏_网络管理器] 客户端已经连接");
+            return;
+        }
+
+        StartClient();
     }
 
     // 玩家对象由服务端创建，所以玩家列表也必须在服务端维护。
