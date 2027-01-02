@@ -5,9 +5,10 @@ public class Version : MonoBehaviour
     // 版本号定义
     public static long 主版本号 = 0;
     public static long 次版本号 = 0;
-    public static long 修订号 = 0;
+    public static long 修订号 = 1;
     public static VersionType versionType = VersionType.Development;
     public static string 版本号 = $"{主版本号}.{次版本号}.{修订号}_{VersionTypeName(versionType)}{VersionSpecialName(versionType)}";
+    public static long 更新识别代号 = 1;
     
     // 版本类型定义
     public enum VersionType

@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 1177443150861670380}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: -1, z: 0}
+  m_LocalPosition: {x: 0, y: -0.895, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -87,8 +87,8 @@ CharacterController:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Height: 2
-  m_Radius: 0.5
+  m_Height: 1.8
+  m_Radius: 0.4
   m_SlopeLimit: 45
   m_StepOffset: 0.3
   m_SkinWidth: 0.08
@@ -127,6 +127,7 @@ MonoBehaviour:
   syncMode: 0
   syncInterval: 0
   "\u89C6\u89D2\u8282\u70B9": {fileID: 5372132231992922108}
+  "\u53EF\u63A7\u73A9\u5BB6ID": 0
   "\u79FB\u52A8\u901F\u5EA6": 5
   "\u8DF3\u8DC3\u901F\u5EA6": 5.5
   "\u91CD\u529B": -25
@@ -142,7 +143,6 @@ MonoBehaviour:
   "\u89D2\u5EA6\u5BB9\u5DEE": 1.5
   "\u77AC\u79FB\u8DDD\u79BB": 3
   "\u8FDC\u7AEF\u63D2\u503C\u901F\u5EA6": 18
-  "\u53EF\u63A7\u73A9\u5BB6ID": 0
 --- !u!114 &-5339628521528362448
 MonoBehaviour:
   m_ObjectHideFlags: 0

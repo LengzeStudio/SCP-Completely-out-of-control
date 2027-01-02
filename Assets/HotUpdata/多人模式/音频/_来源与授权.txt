@@ -1,0 +1,32 @@
+恐怖纯音乐循环 BGM — 来源与授权说明
+下载整理日期：2027-01-01
+
+所有曲目均为 CC0 1.0（公有领域贡献/Public Domain Dedication）：
+可商用、可修改、可再分发，无需署名。以下署名仅为方便追溯来源，并非授权要求。
+CC0 协议全文：https://creativecommons.org/publicdomain/zero/1.0/
+
+【来源一】Welcome to Stillwater — Tsorthan Grove（OpenGameArt）
+页面：https://opengameart.org/content/welcome-to-stillwater
+页面标注 License(s): CC0
+作者说明：CC0 / Public Domain. No Rights Reserved. Free to use, no attribution required.
+原始文件：welcome_to_stillwater_ogg.7z（内含 5 首可循环曲目；另有 FLAC 版本可下载）
+说明：作者称这 5 首为受 Silent Hill 启发的循环氛围曲，均已内嵌循环点。
+
+1. Infection in the Walls.ogg      时长约 02:33   氛围/压迫感，适合长时循环
+2. Pale Fog and Empty Streets.ogg  时长约 00:19   短循环，空旷雾气感
+3. Shadow of Night.ogg             时长约 00:32   暗夜氛围
+4. Stalked By Hell.ogg             时长约 00:38   被追逐的紧张感
+5. Wrong Side of Town.ogg          时长约 01:16   阴森城镇氛围
+
+【来源二】Horror Loop — TinyWorlds（OpenGameArt）
+页面：https://opengameart.org/content/horror-loop
+页面标注 License(s): CC0
+下载包内附 readme.pdf（未复制到本目录，仅保留音频）
+原始文件：horror_music.zip（内含 horror_loop.mp3）
+
+6. horror_loop.mp3                 时长约 03:02   恐怖循环曲，可直接循环
+
+备注：
+- 以上 6 个音频文件未做任何转码或剪辑，保持原始码流。
+- Unity 将自动为这些文件生成 .meta 并导入；OGG/MP3 均可直接被 AudioSource 播放，勾选 Loop 即可循环。
+- 若后续更换音频，请保留本说明或同步更新，以免授权来源丢失。
